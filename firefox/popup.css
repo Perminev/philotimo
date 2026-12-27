@@ -1,0 +1,65 @@
+:root {
+  --bg: #FDE0B8;
+  --text: #000000;
+  --muted: #000000;
+}
+
+@font-face {
+  font-family: Mononoki; 
+  src: url(fonts/mononoki-Regular.woff); 
+}
+
+* {
+  text-align: center;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 260px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Mononoki;
+  -webkit-font-smoothing: antialiased;
+}
+
+.panel {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.status-badge {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.title {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.desc {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+ul li{
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.45;
+  list-style-type: none;
+}
+
+ul li:before{
+  border-radius: 50%;
+  color: var(--active);
+  flex-shrink: 0;
+  padding-right: 0.5em;
+  content: '\2022 ';
+}

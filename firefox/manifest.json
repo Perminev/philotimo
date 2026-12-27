@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Philotimo",
+  "version": "1.0.0",
+  "description": "Removes the restriction on selecting/copying and overrides Page Visibility API and blocks blur/focus events so the tab always appears active. ",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{f47ac10b-58cc-4372-a567-0e02b2c3d479}",
+      "strict_min_version": "109.0"
+    }
+  },
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Philotimo"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content-bridge.js"],
+      "css": ["unlock.css"],
+      "run_at": "document_start",
+      "all_frames": true
+    },
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content-main.js"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true
+    }
+  ]
+}
