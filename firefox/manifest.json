@@ -5,8 +5,11 @@
   "description": "Removes the restriction on selecting/copying and overrides Page Visibility API and blocks blur/focus events so the tab always appears active. ",
   "browser_specific_settings": {
     "gecko": {
-      "id": "{f47ac10b-58cc-4372-a567-0e02b2c3d479}",
-      "strict_min_version": "109.0"
+      "id": "{57f12077-506e-45f5-87c5-55a463c46b9c}",
+      "strict_min_version": "109.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
     }
   },
   "icons": {
