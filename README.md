@@ -1,4 +1,4 @@
-# Philotimo / Филотимо
+# Philо́timo / Фило́тимо
 
 ## ENG
 An improved and expanded version of **[VFD](https://github.com/Perminev/Visibility-Focus-Disabler)** — now with a GUI and additional functions.
